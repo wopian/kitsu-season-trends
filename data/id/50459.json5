@@ -3,7 +3,7 @@
   i: 50459,
   t: 'Odekake Kozame 2nd Season',
   u: 1,
-  poster: 'https://media.kitsu.app/anime/50459/poster_image/small-eea9bcef8d944364983ca21396ab8f18.jpeg',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50459/poster_image/f84a7d1654c7437af1d03ca4851473ce.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261201%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261201T220604Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=65eda2ee76227d52048d3f761890e3964705bd976c157eb2e2546b5446a37c93',
  },
  data: [
   {
@@ -1602,6 +1602,15 @@
   {
    i: 145,
    d: 498910,
+   w: 5.46,
+   l: 8.33,
+   p: 0.5,
+   o: 0.5,
+   r: 1,
+  },
+  {
+   i: 146,
+   d: 498934,
    w: 5.46,
    l: 8.33,
    p: 0.5,
