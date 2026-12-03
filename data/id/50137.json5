@@ -3,7 +3,7 @@
   i: 50137,
   t: 'Bang Dream! Yume∞Mita',
   u: 0,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50137/poster_image/bd36ff49de52ed8f5302366981bb77e1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261202%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261202T220549Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=7a851a66217a659c8a1e6cdd25d6b85b7892c52370f102d992ee20eb2b68a32c',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50137/poster_image/bd36ff49de52ed8f5302366981bb77e1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261203%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261203T220429Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=72a7171505ed3424687642837b147c63000c03b9a89be18a1b159ec66559b8e3',
  },
  data: [
   {
@@ -1305,6 +1305,15 @@
   {
    i: 164,
    d: 498958,
+   w: 54.04,
+   l: 61.64,
+   p: 35.75,
+   o: 17.25,
+   r: 53,
+  },
+  {
+   i: 165,
+   d: 498982,
    w: 54.04,
    l: 61.64,
    p: 35.75,
