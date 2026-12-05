@@ -1,0 +1,19 @@
+{
+ meta: {
+  i: 50902,
+  t: 'Tekken! Yurutto Cartoon',
+  u: 1,
+  poster: 'https://media.kitsu.app/anime/50902/poster_image/small-98bcf407170bc942e6157720175a6b73.jpeg',
+ },
+ data: [
+  {
+   i: 0,
+   d: 499030,
+   w: 1.46,
+   l: 4.17,
+   p: 0.25,
+   o: 0.75,
+   r: 1,
+  },
+ ],
+}

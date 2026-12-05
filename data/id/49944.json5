@@ -1,0 +1,19 @@
+{
+ meta: {
+  i: 49944,
+  t: 'Da Zhu Zai (2023) 2nd Season',
+  u: 1,
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49944/poster_image/c243a64f1b241c8c5b808953d0a7e280.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261205%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261205T220340Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=4eccb5762e63b9c31d86b9d96ae1397974ed33946e62e8a6f027acd7bc43bb9d',
+ },
+ data: [
+  {
+   i: 0,
+   d: 499030,
+   w: 39.97,
+   l: 43.18,
+   p: 4.75,
+   o: 1.25,
+   r: 6,
+  },
+ ],
+}

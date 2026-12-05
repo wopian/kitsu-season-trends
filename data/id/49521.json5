@@ -1,0 +1,19 @@
+{
+ meta: {
+  i: 49521,
+  t: 'Tong Ling Fei 2nd Season',
+  u: 1,
+  poster: 'https://media.kitsu.app/anime/49521/poster_image/small-2f13296db2668ef065dbaf1bca8fe1fb.jpeg',
+ },
+ data: [
+  {
+   i: 0,
+   d: 499030,
+   w: 47.41,
+   l: 54.76,
+   p: 11.5,
+   o: 4.5,
+   r: 16,
+  },
+ ],
+}
