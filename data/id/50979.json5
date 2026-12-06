@@ -1,0 +1,19 @@
+{
+ meta: {
+  i: 50979,
+  t: 'Wu Dong Qian Kun 7th Season',
+  u: 1,
+  poster: 'https://media.kitsu.app/anime/50979/poster_image/small-0d0808877b74daf9a55d99374de226db.jpeg',
+ },
+ data: [
+  {
+   i: 0,
+   d: 499054,
+   w: 20.65,
+   l: 16.67,
+   p: 1,
+   o: 0,
+   r: 1,
+  },
+ ],
+}
