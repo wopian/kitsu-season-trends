@@ -1,0 +1,19 @@
+{
+ meta: {
+  i: 51263,
+  t: 'Huowang',
+  u: 1,
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/poster_image/0a66d94d26f5f2c98c6b00e14b4b99b3.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261210%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261210T220521Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=d6ca28802845bb07c0f6277bbac482311720d57085274b1dff7e1491641f3731',
+ },
+ data: [
+  {
+   i: 0,
+   d: 499150,
+   w: 1.46,
+   l: 4.17,
+   p: 0.25,
+   o: 0.75,
+   r: 1,
+  },
+ ],
+}
