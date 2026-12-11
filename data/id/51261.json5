@@ -1,0 +1,19 @@
+{
+ meta: {
+  i: 51261,
+  t: 'Maomao no Hitorigoto 3rd Season',
+  u: 1,
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/poster_image/dcadd84a7bd106f5a0b395347e122b4c.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261211%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261211T220452Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=26076ff4b10caa73ceb8a978ae2f9cd7f6bc8f2ee4d0ead4a4e9be8bd388cf06',
+ },
+ data: [
+  {
+   i: 0,
+   d: 499174,
+   w: 5.46,
+   l: 8.33,
+   p: 0.5,
+   o: 0.5,
+   r: 1,
+  },
+ ],
+}
