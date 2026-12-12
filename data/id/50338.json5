@@ -3,7 +3,7 @@
   i: 50338,
   t: 'Mahou Shoujo Ikusei Keikaku: restart',
   u: 0,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50338/poster_image/487a04862ba11ee73f7445a3c8d60ac2.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261211%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261211T220448Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=3f95004e902f7e62ef6d8f6a21feafc9b887ae35e08ed749e553a3110f26da25',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50338/poster_image/487a04862ba11ee73f7445a3c8d60ac2.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261212%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261212T220424Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=447175131186ffb22f4346bfece6aebcdb80fa61ecd3928527e3ee1c721034ad',
  },
  data: [
   {
@@ -679,6 +679,16 @@
   {
    i: 67,
    d: 499174,
+   w: 42,
+   l: 50,
+   p: 9.5,
+   o: 4.5,
+   r: 14,
+   f: 1,
+  },
+  {
+   i: 68,
+   d: 499198,
    w: 42,
    l: 50,
    p: 9.5,
