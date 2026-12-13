@@ -3,7 +3,7 @@
   i: 49877,
   t: 'Seitokai ni mo Ana wa Aru!',
   u: 0,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49877/poster_image/4850b0a42082f0554af1dd38bf4e7bfe.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261212%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261212T220422Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=83f968373bbe463e509c211057fee23794d7223754d7483b0b3236dd5aed8dca',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49877/poster_image/4850b0a42082f0554af1dd38bf4e7bfe.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261213%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261213T220452Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=f7fa5a9569854ecbb0e485f374c8466ee57be6ebf0fe9685495edc657eaaefa6',
  },
  data: [
   {
@@ -919,6 +919,16 @@
    p: 80.25,
    o: 16.75,
    r: 97,
+   f: 3,
+  },
+  {
+   i: 79,
+   d: 499222,
+   w: 74.17,
+   l: 78.81,
+   p: 82.75,
+   o: 17.25,
+   r: 100,
    f: 3,
   },
  ],

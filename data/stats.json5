@@ -1,6 +1,6 @@
 {
  version: 1,
- updated: '2026-12-12T22:04:15.374Z',
+ updated: '2026-12-13T22:04:44.911Z',
  uniqueAnime: 3028,
  seasons: [
   {
@@ -566,11 +566,11 @@
    ona: 138,
    new: 88,
    leftovers: 232,
-   updated: '2026-12-12T22:04:15.374Z',
-   averageRating: 48.68296874999997,
+   updated: '2026-12-13T22:04:44.911Z',
+   averageRating: 48.70318749999997,
    ratedAnime: 320,
-   ratingSubmissions: 213038,
-   favourites: 12762,
+   ratingSubmissions: 213168,
+   favourites: 12765,
    scoringMethod: 'Laplace',
   },
   {
@@ -581,10 +581,10 @@
    ona: 133,
    new: 79,
    leftovers: 212,
-   updated: '2026-12-12T22:04:15.374Z',
-   averageRating: 43.6814089347079,
+   updated: '2026-12-13T22:04:44.911Z',
+   averageRating: 43.71604810996562,
    ratedAnime: 291,
-   ratingSubmissions: 196918,
+   ratingSubmissions: 197028,
    favourites: 12368,
    scoringMethod: 'Laplace',
   },
