@@ -3,7 +3,7 @@
   i: 50021,
   t: 'Kusuriya no Hitorigoto 3rd Season',
   u: 0,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50021/poster_image/86805fd5105a8da9c0d9c34e5d254992.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261213%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261213T220452Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=6072308cf0d1accc219705b58e34c6d17c8d0def6e5282424760540406cb27a5',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50021/poster_image/86805fd5105a8da9c0d9c34e5d254992.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261214%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261214T220403Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=b0e2ce06b89b6318711706dfdf58a0f876be22fc732f94fb3accf0417c6fcd68',
  },
  data: [
   {
@@ -1289,6 +1289,16 @@
   {
    i: 113,
    d: 499222,
+   w: 81.04,
+   l: 84.49,
+   p: 133.5,
+   o: 19.5,
+   r: 153,
+   f: 15,
+  },
+  {
+   i: 114,
+   d: 499246,
    w: 81.04,
    l: 84.49,
    p: 133.5,
