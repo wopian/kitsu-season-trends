@@ -3,7 +3,7 @@
   i: 50497,
   t: 'Dragon Ball Super: Beerus',
   u: 0,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50497/poster_image/24c59ad7f8a33219f53fc4d057bca645.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261215%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261215T220514Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=80d3d3a761e881889870e226d9dddb5652bbdfc03400a4a113a85d198d31fd77',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50497/poster_image/24c59ad7f8a33219f53fc4d057bca645.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261216%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261216T220407Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=6e0b3a40b6919f0a64ebcb7b38cde6dc3df03e03b83d79e33d9a40ce36ec12a9',
  },
  data: [
   {
@@ -784,6 +784,16 @@
    p: 25.25,
    o: 6.75,
    r: 32,
+   f: 2,
+  },
+  {
+   i: 63,
+   d: 499294,
+   w: 63.08,
+   l: 69.08,
+   p: 26.25,
+   o: 6.75,
+   r: 33,
    f: 2,
   },
  ],
