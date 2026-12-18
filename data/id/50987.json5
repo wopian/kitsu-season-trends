@@ -1,7 +1,7 @@
 {
  meta: {
   i: 50987,
-  t: 'FX Fighter Kurumi-chan',
+  t: 'FX Senshi Kurumi-chan',
   u: 0,
   poster: 'https://media.kitsu.app/anime/50987/poster_image/small-78225186e4e8639b0787270f15fc5be1.jpeg',
  },
@@ -707,6 +707,15 @@
    p: 38.75,
    o: 18.25,
    r: 57,
+  },
+  {
+   i: 78,
+   d: 499342,
+   w: 56.1,
+   l: 63.13,
+   p: 50.5,
+   o: 24.5,
+   r: 75,
   },
  ],
 }

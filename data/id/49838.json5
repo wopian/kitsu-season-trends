@@ -3,7 +3,7 @@
   i: 49838,
   t: 'Watashi no Shiawase na Kekkon Tokubetsu-hen',
   u: 1,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49838/poster_image/f6e968f9d3fcc3675a7b6538d5370363.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261217%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261217T220342Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=069af7b7c5fc16870f0b7e4d94a4a68f133266ba41fb2624dc2f5d5315cafcba',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49838/poster_image/f6e968f9d3fcc3675a7b6538d5370363.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261218%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261218T220345Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=5cfd5a56853fbfc32c43b3834758a494de0adcc87b18d2c188be6b4850970f54',
  },
  data: [
   {
@@ -784,6 +784,16 @@
    p: 37.25,
    o: 9.75,
    r: 47,
+   f: 2,
+  },
+  {
+   i: 78,
+   d: 499342,
+   w: 65.74,
+   l: 71.7,
+   p: 38,
+   o: 10,
+   r: 48,
    f: 2,
   },
  ],

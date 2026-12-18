@@ -3,7 +3,7 @@
   i: 48397,
   t: 'Kikansha no Mahou wa Tokubetsu desu 2nd Season',
   u: 0,
-  poster: 'https://media.kitsu.app/anime/48397/poster_image/small-1e13afbbe0aad1f7abd0a3ee918c7104.jpeg',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/48397/poster_image/0975a24e285b1aacbce97bac07b89bb2.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261218%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261218T220351Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=5e35e50dc22a887c8b8e099167573036bf426baaceca268be3afbf7ba078547f',
  },
  data: [
   {
@@ -3539,6 +3539,16 @@
   {
    i: 87,
    d: 499318,
+   w: 56.43,
+   l: 63.83,
+   p: 30,
+   o: 12,
+   r: 42,
+   f: 2,
+  },
+  {
+   i: 88,
+   d: 499342,
    w: 56.43,
    l: 63.83,
    p: 30,

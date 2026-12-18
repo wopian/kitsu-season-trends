@@ -3,7 +3,7 @@
   i: 49437,
   t: 'Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season',
   u: 0,
-  poster: 'https://media.kitsu.app/anime/49437/poster_image/small-904a2f1b8df4167b35f32f233e05c66b.jpeg',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49437/poster_image/825550350701596e3602efaf43095acd.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261218%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261218T220345Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=e19591709b4947243081b1f5358607cdd207655b219880ee99a55e68073d1d7a',
  },
  data: [
   {
@@ -976,6 +976,16 @@
    p: 76.25,
    o: 24.75,
    r: 101,
+   f: 1,
+  },
+  {
+   i: 99,
+   d: 499342,
+   w: 66.4,
+   l: 72.02,
+   p: 78.5,
+   o: 25.5,
+   r: 104,
    f: 1,
   },
  ],

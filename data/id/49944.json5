@@ -3,7 +3,7 @@
   i: 49944,
   t: 'Da Zhu Zai (2023) 2nd Season',
   u: 1,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49944/poster_image/c243a64f1b241c8c5b808953d0a7e280.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261217%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261217T220350Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=50227213fc99cc04428246ea1503a08383299a4e2b9f6a2788a53c1292307cb6',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49944/poster_image/c243a64f1b241c8c5b808953d0a7e280.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261218%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261218T220345Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=9fcb3e72b481f0d983c0d106b2a87c350c0c570623f7e405be797a87c921c473',
  },
  data: [
   {
@@ -117,6 +117,15 @@
   {
    i: 12,
    d: 499318,
+   w: 39.97,
+   l: 43.18,
+   p: 4.75,
+   o: 1.25,
+   r: 6,
+  },
+  {
+   i: 13,
+   d: 499342,
    w: 39.97,
    l: 43.18,
    p: 4.75,

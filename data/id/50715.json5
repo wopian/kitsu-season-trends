@@ -3,7 +3,7 @@
   i: 50715,
   t: 'Kizu darake Seijo yori Houfuku wo Komete Season2',
   u: 0,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50715/poster_image/af27ac2e1646af805fa05fd1b2f3c834.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261217%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261217T220349Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=65fa12c4deb9487d7a480b0326ffe1a9ef2e5a9e42e91917a88cdab7adab89ac',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50715/poster_image/af27ac2e1646af805fa05fd1b2f3c834.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261218%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261218T220347Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=fddfe5644c22df3927e17b17fc217a9bb7d67c3129c9c66bb69025647c97238b',
  },
  data: [
   {
@@ -671,6 +671,15 @@
    p: 3,
    o: 3,
    r: 6,
+  },
+  {
+   i: 74,
+   d: 499342,
+   w: 22.59,
+   l: 31.25,
+   p: 3.75,
+   o: 3.25,
+   r: 7,
   },
  ],
 }
