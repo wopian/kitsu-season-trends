@@ -3,7 +3,7 @@
   i: 50208,
   t: 'Hotel Inhumans 2nd Season',
   u: 0,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50208/poster_image/b9bab3f544f6fa26e46014bad0e22e9c.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261218%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261218T220352Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=843461947ae04e72b9aa8eaec170ea5f8c9de7c0a6ed20ecbf9239d0752102be',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50208/poster_image/b9bab3f544f6fa26e46014bad0e22e9c.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261219%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261219T220357Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=954c24638462fc509d1fccee3a18d21d6079794423c6d1d02556cfa3fd90308c',
  },
  data: [
   {
@@ -684,6 +684,15 @@
   {
    i: 75,
    d: 499342,
+   w: 35.89,
+   l: 41.67,
+   p: 5,
+   o: 2,
+   r: 7,
+  },
+  {
+   i: 76,
+   d: 499366,
    w: 35.89,
    l: 41.67,
    p: 5,
