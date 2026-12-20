@@ -3,7 +3,7 @@
   i: 50104,
   t: 'Sekiro: No Defeat',
   u: 0,
-  poster: 'https://media.kitsu.app/anime/50104/poster_image/small-32321a83ab044fbe2af68ba9240052ea.jpeg',
+  poster: 'https://media.kitsu.app/anime/50104/poster_image/small-71698fc7d9bec0db1eddbc752d2ba4c9.jpeg',
  },
  data: [
   {
@@ -657,6 +657,15 @@
   {
    i: 72,
    d: 499366,
+   w: 20.65,
+   l: 16.67,
+   p: 1,
+   o: 0,
+   r: 1,
+  },
+  {
+   i: 73,
+   d: 499390,
    w: 20.65,
    l: 16.67,
    p: 1,

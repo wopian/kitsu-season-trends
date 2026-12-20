@@ -1,0 +1,19 @@
+{
+ meta: {
+  i: 51213,
+  t: 'Zhen Hun Jie 5th Season',
+  u: 1,
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/poster_image/9b747e36a69b261f1152a967f480d851.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261220%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261220T220549Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=4baf1dbffd192ce481e5f86def7c59ef8e5ee2d39ce4bfa16706ebb4e4250e37',
+ },
+ data: [
+  {
+   i: 0,
+   d: 499390,
+   w: 5.46,
+   l: 8.33,
+   p: 0.5,
+   o: 0.5,
+   r: 1,
+  },
+ ],
+}

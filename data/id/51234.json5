@@ -1,0 +1,19 @@
+{
+ meta: {
+  i: 51234,
+  t: 'Diyi Xulie 2',
+  u: 1,
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/poster_image/bb218dd0abfb6753f22d751d7c29dd1a.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261220%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261220T220549Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=2c0308f8f474bd840365d8cc7ba29d520564dd857a4d381584ac0a50bd9a81cc',
+ },
+ data: [
+  {
+   i: 0,
+   d: 499390,
+   w: 5.46,
+   l: 8.33,
+   p: 0.5,
+   o: 0.5,
+   r: 1,
+  },
+ ],
+}

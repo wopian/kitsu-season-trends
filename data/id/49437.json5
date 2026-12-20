@@ -3,7 +3,7 @@
   i: 49437,
   t: 'Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season',
   u: 0,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49437/poster_image/825550350701596e3602efaf43095acd.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261219%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261219T220350Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=610c968e1d07807ec42c0207f4b6a44b713ff79a52014f680b411430b949b8e7',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49437/poster_image/825550350701596e3602efaf43095acd.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261220%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261220T220539Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=36321a201a0c208f5cb061c17be20fd79b0627c957bf4d0fa786fe59c8e91474',
  },
  data: [
   {
@@ -996,6 +996,16 @@
    p: 84.75,
    o: 27.25,
    r: 112,
+   f: 1,
+  },
+  {
+   i: 101,
+   d: 499390,
+   w: 67.84,
+   l: 73.17,
+   p: 90,
+   o: 28,
+   r: 118,
    f: 1,
   },
  ],
