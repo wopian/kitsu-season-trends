@@ -3,7 +3,7 @@
   i: 50032,
   t: 'Honoo no Toukyuujyo Dodge Danko',
   u: 0,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50032/poster_image/105891126e812c0baf2d27c090ec6468.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261220%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261220T220543Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=680de9e3b5fb7d4ed49c09a10ab5097f2409359475e9279297a8e453d36b6703',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50032/poster_image/105891126e812c0baf2d27c090ec6468.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261221%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261221T220405Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=7839ac6e12936a7b1110179c8b43a1eeb13e21dcbbbc979e1771cf1d317b8548',
  },
  data: [
   {
@@ -1404,6 +1404,15 @@
   {
    i: 165,
    d: 499390,
+   w: 45.45,
+   l: 53.41,
+   p: 11.75,
+   o: 5.25,
+   r: 17,
+  },
+  {
+   i: 166,
+   d: 499414,
    w: 45.45,
    l: 53.41,
    p: 11.75,

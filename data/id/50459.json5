@@ -3,7 +3,7 @@
   i: 50459,
   t: 'Odekake Kozame 2nd Season',
   u: 1,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50459/poster_image/f84a7d1654c7437af1d03ca4851473ce.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261220%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261220T220548Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=2c7cdaf2ec802cdea11669b0627c8ee8b289f03496266cc515db9add5693e8c6',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50459/poster_image/f84a7d1654c7437af1d03ca4851473ce.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261221%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261221T220410Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=5bc0010e555b8f0327f293afc939a2ef388a8e4f2389a6e5190bbd27446dc8b3',
  },
  data: [
   {
@@ -1782,6 +1782,15 @@
   {
    i: 165,
    d: 499390,
+   w: 5.46,
+   l: 8.33,
+   p: 0.5,
+   o: 0.5,
+   r: 1,
+  },
+  {
+   i: 166,
+   d: 499414,
    w: 5.46,
    l: 8.33,
    p: 0.5,
