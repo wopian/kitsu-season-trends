@@ -3,7 +3,7 @@
   i: 51213,
   t: 'Zhen Hun Jie 5th Season',
   u: 1,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/poster_image/9b747e36a69b261f1152a967f480d851.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261221%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261221T220411Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=b8ec3831a64efcea6a07809a05b376a14b5d996be249c6f80efbfbf01b6638de',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/poster_image/9b747e36a69b261f1152a967f480d851.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261222%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261222T220420Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=843dcb9dfae225cff9f65144c3fca20b9765f1b3c6f485071a4ca15c2c072698',
  },
  data: [
   {
@@ -18,6 +18,15 @@
   {
    i: 1,
    d: 499414,
+   w: 14.17,
+   l: 17.86,
+   p: 1.25,
+   o: 0.75,
+   r: 2,
+  },
+  {
+   i: 2,
+   d: 499438,
    w: 14.17,
    l: 17.86,
    p: 1.25,
