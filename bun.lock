@@ -8,7 +8,7 @@
         "@nuxt/ui": "4.12.0",
         "@tabler/icons-vue": "3.52.0",
         "json5": "2.2.3",
-        "kitsu-native": "13.0.3",
+        "kitsu-native": "13.0.4",
         "msgpack-lite": "0.2.4",
         "nuxt": "4.6.4",
         "nuxt-charts": "3.2.0",
@@ -1036,9 +1036,9 @@
 
     "json5": ["json5@2.2.3", "", { "bin": { "json5": "lib/cli.js" } }, "sha512-XmOWe7eyHYH14cLdVPoyg+GOH3rYX++KpzrylJwSW98t3Nk+U8XOl8FWKOgwtzdb8lXGf6zYwDUzeHMWfxasyg=="],
 
-    "kitsu-core": ["kitsu-core@13.0.3", "", {}, "sha512-m7a+NWhl7LIgZEVdHkjEPWkPy0R+aUiUTDBkb02D1UnaoSVMJy9p14o72hy0W/NuR3gPv2BzHAJQ7zVgq4GHVw=="],
+    "kitsu-core": ["kitsu-core@13.0.4", "", {}, "sha512-aV06uYPF3o9LhAcrxNcf9mwhg5Av0HSogUSIcdj16c6ItxrzM8nzpoWT5vepgoDJP0eMWnsprP24nFUDSag43w=="],
 
-    "kitsu-native": ["kitsu-native@13.0.3", "", { "dependencies": { "kitsu-core": "^13.0.3", "pluralize": "^8.0.0" } }, "sha512-U2E52IlbmmLjkqDMFtZqIYZ1ZCu1J51A+tqRwPozeiby/U7jZ2fErAzFmPjIHJCxRqtS0ka9g7Nz3rWzkeHy4w=="],
+    "kitsu-native": ["kitsu-native@13.0.4", "", { "dependencies": { "kitsu-core": "^13.0.4", "pluralize": "^8.0.0" } }, "sha512-rTHj52ILUeQ1iWmMz2waZ0AQUSHJXudsdBeWprGCKc0JkJNIA5WM17rr1z4pFHnQvIlKjqjvDxiuJHcBKzOBwQ=="],
 
     "kleur": ["kleur@4.1.5", "", {}, "sha512-o+NO+8WrRiQEE4/7nwRJhN1HWpVmJm511pBHUxPLtp0BUISzlBplORYSmTclCnJvQq2tKu/sgl3xVpkc7ZWuQQ=="],
 
