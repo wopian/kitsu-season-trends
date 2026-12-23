@@ -3,7 +3,7 @@
   i: 49008,
   t: 'Magical Knight Rayearth (2026)',
   u: 0,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49008/poster_image/cfaa988bcb352985d3ee1f36fd94c444.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261222%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261222T220416Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=f98f363ec418fbf6d0f09adca4bb01293a80e93310af37ba91e6537fff8e9755',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49008/poster_image/cfaa988bcb352985d3ee1f36fd94c444.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261223%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261223T220410Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=328aa9d987fb5fc2e7ccee3aa764021b2480e934c58548426eb7e8bd3baa04f7',
  },
  data: [
   {
@@ -734,6 +734,16 @@
   {
    i: 76,
    d: 499438,
+   w: 52.03,
+   l: 59.85,
+   p: 19.75,
+   o: 8.25,
+   r: 28,
+   f: 1,
+  },
+  {
+   i: 77,
+   d: 499462,
    w: 52.03,
    l: 59.85,
    p: 19.75,

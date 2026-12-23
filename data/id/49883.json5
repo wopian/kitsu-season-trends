@@ -3,7 +3,7 @@
   i: 49883,
   t: 'Aoashi 2nd Season',
   u: 0,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49883/poster_image/f55850b6adf72ddd39d7b78cbe500559.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261222%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261222T220411Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=7e5609d627ddbff2cc7ad69630aa3f7d51aebb3ca01bcb673568d313208d7176',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/49883/poster_image/f55850b6adf72ddd39d7b78cbe500559.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261223%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261223T220404Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=52d11f881c1b5279dbaac3f08632434050db2f614c30c63defb116041b375d42',
  },
  data: [
   {
@@ -977,6 +977,15 @@
    p: 72.75,
    o: 8.25,
    r: 81,
+  },
+  {
+   i: 93,
+   d: 499462,
+   w: 81.44,
+   l: 84.72,
+   p: 76.25,
+   o: 8.75,
+   r: 85,
   },
  ],
 }
