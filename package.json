@@ -21,7 +21,7 @@
     "backfill:stats": "bun scripts/backfill-stats.ts"
   },
   "dependencies": {
-    "@nuxt/ui": "4.12.0",
+    "@nuxt/ui": "4.13.3",
     "@tabler/icons-vue": "3.52.0",
     "json5": "2.2.3",
     "kitsu-native": "13.0.4",
