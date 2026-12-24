@@ -3,7 +3,7 @@
   i: 48397,
   t: 'Kikansha no Mahou wa Tokubetsu desu 2nd Season',
   u: 0,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/48397/poster_image/0975a24e285b1aacbce97bac07b89bb2.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261223%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261223T220410Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=18f6fb78775fa7344af53359d5e5ae98ced388f94f0e1a66cb1e6271435ee7d0',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/48397/poster_image/0975a24e285b1aacbce97bac07b89bb2.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261224%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261224T220417Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=1543cf054879a01cb87914b907671a7d212f43306b6159f055a266a1eddf226b',
  },
  data: [
   {
@@ -3604,6 +3604,16 @@
    p: 39,
    o: 15,
    r: 54,
+   f: 2,
+  },
+  {
+   i: 94,
+   d: 499486,
+   w: 59.95,
+   l: 66.67,
+   p: 50,
+   o: 20,
+   r: 70,
    f: 2,
   },
  ],

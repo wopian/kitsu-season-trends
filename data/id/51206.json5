@@ -1,0 +1,19 @@
+{
+ meta: {
+  i: 51206,
+  t: 'Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW',
+  u: 1,
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/poster_image/1884c313a87aa0fefa8dbbc92de56cda.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261224%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261224T220421Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=0f7b2ce3bf2a0c33c61f5d10377a9fe1d395d3891ecc0f4afd4c1b1f3c900bff',
+ },
+ data: [
+  {
+   i: 0,
+   d: 499486,
+   w: 11.79,
+   l: 12.5,
+   p: 0.75,
+   o: 0.25,
+   r: 1,
+  },
+ ],
+}
