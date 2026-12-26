@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@nuxt/ui": "4.13.3",
-    "@tabler/icons-vue": "3.59.0",
+    "@tabler/icons-vue": "3.60.0",
     "json5": "2.2.3",
     "kitsu-native": "13.0.4",
     "msgpack-lite": "0.2.4",
