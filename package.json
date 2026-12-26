@@ -27,7 +27,7 @@
     "kitsu-native": "13.0.4",
     "msgpack-lite": "0.2.4",
     "nuxt": "4.7.1",
-    "nuxt-charts": "3.2.0",
+    "nuxt-charts": "3.4.0",
     "vue": "3.5.48",
     "wilson-rate": "1.0.2"
   },
