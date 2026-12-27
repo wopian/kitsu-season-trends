@@ -1,0 +1,19 @@
+{
+ meta: {
+  i: 50587,
+  t: 'Junket Bank',
+  u: 0,
+  poster: 'https://media.kitsu.app/anime/50587/poster_image/small-83173bf5bc9f0ad40028f9903118d415.jpeg',
+ },
+ data: [
+  {
+   i: 0,
+   d: 499558,
+   w: 11.79,
+   l: 12.5,
+   p: 0.75,
+   o: 0.25,
+   r: 1,
+  },
+ ],
+}

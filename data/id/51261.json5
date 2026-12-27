@@ -3,7 +3,7 @@
   i: 51261,
   t: 'Maomao no Hitorigoto 3rd Season',
   u: 1,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/poster_image/dcadd84a7bd106f5a0b395347e122b4c.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261226%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261226T220351Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=1daad4f1de22a54003b6bf938f30aac67645622dc9b089d5d1007e33b83bd0b2',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/poster_image/dcadd84a7bd106f5a0b395347e122b4c.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261227%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261227T220355Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=b215d70f7d4b50386c4378731b49306615cf36c3d0849033df2bdb1958762dcd',
  },
  data: [
   {
@@ -149,6 +149,15 @@
    p: 1.25,
    o: 0.75,
    r: 2,
+  },
+  {
+   i: 16,
+   d: 499558,
+   w: 18.33,
+   l: 25,
+   p: 2.25,
+   o: 1.75,
+   r: 4,
   },
  ],
 }
