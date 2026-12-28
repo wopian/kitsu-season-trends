@@ -3,7 +3,7 @@
   i: 51206,
   t: 'Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW',
   u: 1,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/poster_image/1884c313a87aa0fefa8dbbc92de56cda.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261227%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261227T220402Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=3541b3df966d8bc7c084e2accc012cf2da495543e8434eed5a619f8177fa94c1',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/poster_image/1884c313a87aa0fefa8dbbc92de56cda.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261228%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261228T220426Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=3a2ed955652c2d7d36b3545ee196df36899e71925ce3277cfc53b41d9be36d48',
  },
  data: [
   {
@@ -36,6 +36,15 @@
   {
    i: 3,
    d: 499558,
+   w: 16.42,
+   l: 21.88,
+   p: 1.75,
+   o: 1.25,
+   r: 3,
+  },
+  {
+   i: 4,
+   d: 499582,
    w: 16.42,
    l: 21.88,
    p: 1.75,

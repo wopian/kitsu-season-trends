@@ -3,7 +3,7 @@
   i: 51168,
   t: 'Spirit Circle',
   u: 0,
-  poster: 'https://media.kitsu.app/anime/51168/poster_image/small-8e09f30d1afc0dc5ba93cd5caebb7e51.jpeg',
+  poster: 'https://media.kitsu.app/anime/51168/poster_image/small-142db3b27e1f88422e78b97ee7c0f125.jpeg',
  },
  data: [
   {
@@ -203,6 +203,15 @@
    p: 3.25,
    o: 0.75,
    r: 4,
+  },
+  {
+   i: 22,
+   d: 499582,
+   w: 37.55,
+   l: 40,
+   p: 4,
+   o: 1,
+   r: 5,
   },
  ],
 }

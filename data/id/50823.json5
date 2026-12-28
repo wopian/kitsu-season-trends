@@ -3,7 +3,7 @@
   i: 50823,
   t: 'Mission: Yozakura Family Season 2 Part 2',
   u: 0,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50823/poster_image/eb862651d9a5bbfb560aa258769de9c0.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261227%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261227T220354Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=4b7e65d659b68b6f51e2e34ce2334e2188cbebf0dd135e1802d8feee33527f94',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/50823/poster_image/eb862651d9a5bbfb560aa258769de9c0.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261228%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261228T220418Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=09656cced8dd2ad8eb1f8eb665748864041b02970b1fdb1c6a7a20b2c47c1d9f',
  },
  data: [
   {
@@ -1417,6 +1417,16 @@
    p: 17.75,
    o: 4.25,
    r: 22,
+   f: 1,
+  },
+  {
+   i: 152,
+   d: 499582,
+   w: 61.97,
+   l: 67.5,
+   p: 20.25,
+   o: 4.75,
+   r: 25,
    f: 1,
   },
  ],

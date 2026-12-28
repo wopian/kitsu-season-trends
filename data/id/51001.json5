@@ -1,0 +1,19 @@
+{
+ meta: {
+  i: 51001,
+  t: 'Nezumi-kun no Chokki (TV) 2nd Season',
+  u: 0,
+  poster: 'https://media.kitsu.app/anime/51001/poster_image/small-48a01937f9770a2ff7dbc10f7ed12a21.jpeg',
+ },
+ data: [
+  {
+   i: 0,
+   d: 499582,
+   w: 11.79,
+   l: 12.5,
+   p: 0.75,
+   o: 0.25,
+   r: 1,
+  },
+ ],
+}

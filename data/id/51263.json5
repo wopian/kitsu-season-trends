@@ -3,7 +3,7 @@
   i: 51263,
   t: 'Huowang',
   u: 1,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/poster_image/0a66d94d26f5f2c98c6b00e14b4b99b3.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261227%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261227T220402Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=adce5f199a5c6fd7d835609ce4f1add81187d48ff438fa427c9d583b20418aa4',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/poster_image/0a66d94d26f5f2c98c6b00e14b4b99b3.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261228%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261228T220426Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=8eebbd6ff9ba5347a88dac267ad26f9edf093845e8c9c10df5738eeb40af05fc',
  },
  data: [
   {
@@ -167,6 +167,15 @@
    p: 0.75,
    o: 2.25,
    r: 3,
+  },
+  {
+   i: 18,
+   d: 499582,
+   w: 11.96,
+   l: 19.44,
+   p: 1.75,
+   o: 2.25,
+   r: 4,
   },
  ],
 }

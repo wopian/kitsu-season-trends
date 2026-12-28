@@ -3,7 +3,7 @@
   i: 51234,
   t: 'Diyi Xulie 2',
   u: 1,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/poster_image/bb218dd0abfb6753f22d751d7c29dd1a.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261227%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261227T220402Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=09f4c71ba9477d5c215a02f8593ec678777ade7d99bb15ad00142c8dd58eb807',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/poster_image/bb218dd0abfb6753f22d751d7c29dd1a.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261228%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261228T220426Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=31dbea2cb502ce3fded0986714068a74225270142e3221ba77295070aa98d27d',
  },
  data: [
   {
@@ -72,6 +72,15 @@
   {
    i: 7,
    d: 499558,
+   w: 9.45,
+   l: 14.29,
+   p: 1,
+   o: 1,
+   r: 2,
+  },
+  {
+   i: 8,
+   d: 499582,
    w: 9.45,
    l: 14.29,
    p: 1,
