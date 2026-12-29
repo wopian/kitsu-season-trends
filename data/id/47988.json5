@@ -3,7 +3,7 @@
   i: 47988,
   t: 'Tenkousaki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi datta Ken',
   u: 0,
-  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/47988/poster_image/713e94bfca3c8ddb61ab7568bf22e01a.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261228%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261228T220420Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=169b32d646fecaed5af7eaa923ebce600d6750ab8d3bfec1f5dbb27892687ee7',
+  poster: 'https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/47988/poster_image/713e94bfca3c8ddb61ab7568bf22e01a.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261229%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261229T220419Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=4dff077a1dec77b8f76b9560b08970f697bd922a269c2c011f8b284275f12590',
  },
  data: [
   {
@@ -1804,6 +1804,16 @@
    p: 131,
    o: 81,
    r: 212,
+   f: 3,
+  },
+  {
+   i: 184,
+   d: 499606,
+   w: 54.94,
+   l: 60.21,
+   p: 131.25,
+   o: 81.75,
+   r: 213,
    f: 3,
   },
  ],
