@@ -24,7 +24,7 @@
     "@nuxt/ui": "4.13.3",
     "@tabler/icons-vue": "3.59.0",
     "json5": "2.2.3",
-    "kitsu-native": "13.0.4",
+    "kitsu-native": "13.0.5",
     "msgpack-lite": "0.2.4",
     "nuxt": "4.7.1",
     "nuxt-charts": "3.2.0",
